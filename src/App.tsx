@@ -257,10 +257,10 @@ export function App({ seed }: { seed?: number }) {
       )}
 
       <p className="howto">
-        <b>How to play:</b> eight countries, ten holidays each, in English. Read
-        what the days celebrate, which season they fall in, and which religion
-        they belong to. Three guesses per country; two hints cost 15 points
-        each. The native names come with the answer.
+        <b>How to play.</b> Eight countries, ten holidays each, all in English.
+        The calendar shows what a country celebrates and when. Religion often
+        gives the answer away. Three guesses. A hint costs 15 points, and you
+        get two. Native names come with the answer.
       </p>
     </div>
   );
